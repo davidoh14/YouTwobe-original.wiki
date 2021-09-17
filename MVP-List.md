@@ -1,6 +1,6 @@
 YouTwobe is a clone of the online video-sharing and social media platform, YouTube. Users will be able to explore a feed of videos, regardless of whether they are logged in or not. If a user is logged in, they will be able to upload, edit, and remove videos.
 
-## 1. Hosting on Heroku (09/19/2021) (0.5 days)
+## 1. Hosting on Heroku (09/20/2021) (0.5 days)
 
 ## 2. Authentication (3 days)
 * New account creation

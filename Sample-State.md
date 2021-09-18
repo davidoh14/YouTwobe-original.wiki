@@ -1,1 +1,18 @@
-TBD
+```
+{ 
+    entities: {
+        users: {
+        }
+    }
+
+    ui: {
+    },
+
+    session: {},
+
+    errors: {
+    }
+}
+
+
+```

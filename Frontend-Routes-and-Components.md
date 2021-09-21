@@ -3,7 +3,7 @@
    * `VideoIndex`
       * `VideoIndexItem`
    * `LeftModal`
-      *`SubscriptionsIndex`
+      * `SubscriptionsIndex`
 
 * `/login`
    * `SessionForm`

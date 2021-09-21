@@ -22,9 +22,9 @@
 * `videos/:videoId/edit`
    * `VideoUpdateForm`
 
-* `channel/:channelId`
-   * `ChannelVideoIndex`
-   * `ChannelVideoIndexItem`
+* `user/:userId`
+   * `UserVideoIndex`
+   * `UserVideoIndexItem`
 
 * `/results`
    * `SearchIndex`

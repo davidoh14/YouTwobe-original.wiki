@@ -1,5 +1,5 @@
 ## HTML
-* `GET /` * `StaticPagesController#root` - homepage with feed of videos 
+* `GET /` `StaticPagesController#root` - homepage with feed of videos 
 
 ## API Endpoints
 # users

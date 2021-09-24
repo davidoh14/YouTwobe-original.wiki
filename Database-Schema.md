@@ -2,10 +2,10 @@
 | **column name**     | **datatype**| **details**|
 |-----------------|----------|---------------------------|
 | `id`              | integer  | not null, primary key     |
-| `session_token`   | integer  | not null, indexed, unique |
+| `session_token`   | integer  | not null, indexed |
 | `password_digest` | string   | not null                  |
-| `username`        | string   | not null, indexed, unique |
-| `email`   | string   | not null, indexed, unique |
+| `username`        | string   | not null, indexed |
+| `email`   | string   | not null, indexed |
 | `created_at`      | datetime | not null                  |
 | `updated_at`      | datetime | not null                  |
 * `session_token` - indexed to determine current user

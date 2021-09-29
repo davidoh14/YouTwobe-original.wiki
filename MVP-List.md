@@ -14,8 +14,10 @@ YouTwobe is a clone of the online video-sharing and social media platform, YouTu
 ## 4. Video CRUD (10/4/2021) (2 days)
 * Logged-in users can upload, edit, and remove their own videos
 
-## 5. Likes, Dislikes, and Comments (9/30/2021) (2 days)
+## 5. Likes, Dislikes, and Comments (9/29/2021) (1 day)
 * Users can like or dislike a video
+
+## 6. Comments (9/30/2021) (1 day)
 * Users can comment on a video
 
 ## 6. Search (10/7/2021) (3 days)

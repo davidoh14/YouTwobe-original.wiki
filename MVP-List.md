@@ -20,7 +20,7 @@ YouTwobe is a clone of the online video-sharing and social media platform, YouTu
 ## 6. Comments (9/30/2021) (1 day)
 * Users can comment on a video
 
-## 6. Search (10/7/2021) (3 days)
+## 7. Search (10/7/2021) (3 days)
 * User can query the database for videos with matching titles or descriptions 
 
-## 7. Production README (10/8/2021) (0.5 days)
+## 8. Production README (10/8/2021) (0.5 days)

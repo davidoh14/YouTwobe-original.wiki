@@ -9,7 +9,7 @@ YouTwobe is a clone of the online video-sharing and social media platform, YouTu
 
 ## 3. Videos (9/30/2021) (3 days)
 * Users can find videos to watch on main feed, regardless of whether they are logged in
-* Users can view videos
+* Users can click on a video from the main feed to watch the video itself
 
 ## 4. Video CRUD (10/4/2021) (2 days)
 * Logged-in users can upload, edit, and remove their own videos
